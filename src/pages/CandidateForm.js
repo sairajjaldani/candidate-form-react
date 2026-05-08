@@ -19,7 +19,6 @@ export default function CandidateForm() {
   const [resume, setResume] = useState(null);
   const [errors, setErrors] = useState({});
   const [loading, setLoading] = useState(false);
-  const [step, setStep] = useState(1); // 1 = personal, 2 = employment, 3 = salary+links
 
   const set = (field, value) => {
     setForm(prev => ({ ...prev, [field]: value }));
